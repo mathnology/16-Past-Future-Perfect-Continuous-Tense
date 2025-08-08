@@ -1,0 +1,1426 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Past Future Perfect Continuous Tense - Mathnology Learning</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        
+        body {
+            font-family: 'Poppins', sans-serif;
+        }
+        
+        .gradient-bg {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+        }
+        
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+        
+        .progress-bar {
+            transition: width 0.5s ease;
+        }
+        
+        .fade-in {
+            animation: fadeIn 0.5s ease-in;
+        }
+        
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        
+        .bounce {
+            animation: bounce 0.5s ease;
+        }
+        
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% { transform: translateY(0); }
+            40% { transform: translateY(-10px); }
+            60% { transform: translateY(-5px); }
+        }
+        
+        .mathnology-img {
+            width: 240px;
+            height: 120px;
+            object-fit: contain;
+            border-radius: 12px;
+        }
+        
+        @media (max-width: 768px) {
+            .mathnology-img {
+                width: 140px;
+                height: 70px;
+            }
+            
+            .mobile-text-sm {
+                font-size: 0.875rem;
+            }
+            
+            .mobile-p-4 {
+                padding: 1rem;
+            }
+            
+            .mobile-gap-4 {
+                gap: 1rem;
+            }
+            
+            .mobile-mb-4 {
+                margin-bottom: 1rem;
+            }
+            
+            .mobile-text-lg {
+                font-size: 1.125rem;
+            }
+            
+            .mobile-text-xl {
+                font-size: 1.25rem;
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50 min-h-screen">
+    <!-- Header -->
+    <header class="gradient-bg text-white py-4 md:py-6 px-4">
+        <div class="max-w-6xl mx-auto">
+            <div class="flex flex-col md:flex-row items-center justify-between gap-3 md:gap-4">
+                <div class="text-center md:text-left">
+                    <h1 class="text-2xl md:text-4xl font-bold mb-1 md:mb-2">Past Future Perfect Continuous Tense</h1>
+                </div>
+                <div class="flex-shrink-0">
+                    <img src="https://raw.githubusercontent.com/mathnology/Penelitian-Relevan/refs/heads/main/gif%20mathnology.gif" 
+                         alt="Mathnology" class="mathnology-img bg-white p-1 md:p-2">
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Progress Bar -->
+    <div class="bg-white shadow-sm">
+        <div class="max-w-6xl mx-auto px-4 py-3">
+            <div class="flex justify-between text-sm text-gray-600 mb-2">
+                <span>Progress Pembelajaran</span>
+                <span id="progress-text">0%</span>
+            </div>
+            <div class="w-full bg-gray-200 rounded-full h-2">
+                <div id="progress-bar" class="progress-bar bg-blue-600 h-2 rounded-full" style="width: 0%"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Timeline Illustration -->
+    <div class="bg-gradient-to-r from-indigo-50 to-purple-50 py-6 md:py-8">
+        <div class="max-w-6xl mx-auto px-4">
+            <h3 class="text-lg md:text-xl font-bold text-center text-gray-800 mb-4 md:mb-6">🗺️ Perjalanan Pembelajaran Kita</h3>
+            <div class="flex flex-col md:flex-row justify-between items-center relative">
+                <!-- Timeline Line -->
+                <div class="hidden md:block absolute top-1/2 left-0 right-0 h-1 bg-gradient-to-r from-blue-300 to-purple-300 transform -translate-y-1/2 z-0"></div>
+                
+                <!-- Timeline Steps -->
+                <div class="flex flex-col md:flex-row w-full justify-between relative z-10 space-y-3 md:space-y-0">
+                    <!-- Step 1 -->
+                    <div id="timeline-1" class="flex flex-col items-center text-center bg-white rounded-lg p-3 md:p-4 shadow-md border-2 border-blue-200 max-w-xs mx-auto md:mx-0">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold text-base md:text-lg mb-2">1</div>
+                        <h4 class="font-semibold text-blue-700 mb-1 text-sm md:text-base">Penemuan Awal</h4>
+                        <p class="text-xs text-gray-600">Mengamati pola dalam kalimat</p>
+                        <div class="text-xl md:text-2xl mt-1 md:mt-2">🔍</div>
+                    </div>
+                    
+                    <!-- Step 2 -->
+                    <div id="timeline-2" class="flex flex-col items-center text-center bg-white rounded-lg p-3 md:p-4 shadow-md border-2 border-gray-200 max-w-xs mx-auto md:mx-0 opacity-60">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold text-base md:text-lg mb-2">2</div>
+                        <h4 class="font-semibold text-gray-500 mb-1 text-sm md:text-base">Penemuan Pola</h4>
+                        <p class="text-xs text-gray-500">Memahami aturan kata kerja</p>
+                        <div class="text-xl md:text-2xl mt-1 md:mt-2">🧩</div>
+                    </div>
+                    
+                    <!-- Step 3 -->
+                    <div id="timeline-3" class="flex flex-col items-center text-center bg-white rounded-lg p-3 md:p-4 shadow-md border-2 border-gray-200 max-w-xs mx-auto md:mx-0 opacity-60">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold text-base md:text-lg mb-2">3</div>
+                        <h4 class="font-semibold text-gray-500 mb-1 text-sm md:text-base">Konstruksi Rumus</h4>
+                        <p class="text-xs text-gray-500">Membangun rumus bersama</p>
+                        <div class="text-xl md:text-2xl mt-1 md:mt-2">🏗️</div>
+                    </div>
+                    
+                    <!-- Step 4 -->
+                    <div id="timeline-4" class="flex flex-col items-center text-center bg-white rounded-lg p-3 md:p-4 shadow-md border-2 border-gray-200 max-w-xs mx-auto md:mx-0 opacity-60">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold text-base md:text-lg mb-2">4</div>
+                        <h4 class="font-semibold text-gray-500 mb-1 text-sm md:text-base">Latihan Konstruktif</h4>
+                        <p class="text-xs text-gray-500">Berlatih dengan konteks</p>
+                        <div class="text-xl md:text-2xl mt-1 md:mt-2">💪</div>
+                    </div>
+                    
+                    <!-- Step 5 -->
+                    <div id="timeline-5" class="flex flex-col items-center text-center bg-white rounded-lg p-3 md:p-4 shadow-md border-2 border-gray-200 max-w-xs mx-auto md:mx-0 opacity-60">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold text-base md:text-lg mb-2">5</div>
+                        <h4 class="font-semibold text-gray-500 mb-1 text-sm md:text-base">TOEFL Challenge</h4>
+                        <p class="text-xs text-gray-500">Tes level internasional</p>
+                        <div class="text-xl md:text-2xl mt-1 md:mt-2">🎯</div>
+                    </div>
+                    
+                    <!-- Step 6 -->
+                    <div id="timeline-6" class="flex flex-col items-center text-center bg-white rounded-lg p-3 md:p-4 shadow-md border-2 border-gray-200 max-w-xs mx-auto md:mx-0 opacity-60">
+                        <div class="w-10 h-10 md:w-12 md:h-12 bg-gray-400 rounded-full flex items-center justify-center text-white font-bold text-base md:text-lg mb-2">6</div>
+                        <h4 class="font-semibold text-gray-500 mb-1 text-sm md:text-base">Kesimpulan</h4>
+                        <p class="text-xs text-gray-500">Refleksi pembelajaran</p>
+                        <div class="text-xl md:text-2xl mt-1 md:mt-2">🎉</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Main Content -->
+    <main class="max-w-6xl mx-auto px-4 py-6 md:py-8">
+        <!-- Section 1: Penemuan Awal -->
+        <section id="section-1" class="mb-8 md:mb-12 fade-in">
+            <div class="bg-white rounded-xl shadow-lg p-4 md:p-8 card-hover">
+                <h2 class="text-xl md:text-3xl font-bold text-gray-800 mb-4 md:mb-6 text-center">
+                    🔍 Mari Kita Temukan Bersama!
+                </h2>
+                
+                <!-- Video Pembelajaran -->
+                <div class="mb-6 md:mb-8 bg-gradient-to-r from-red-50 to-pink-50 p-4 md:p-6 rounded-xl border-2 border-red-200">
+                    <div class="flex items-center gap-2 md:gap-3 mb-3 md:mb-4">
+                        <div class="text-2xl md:text-3xl">🎥</div>
+                        <div>
+                            <h3 class="text-lg md:text-xl font-bold text-red-700">Video Pembelajaran</h3>
+                            <p class="text-xs md:text-sm text-red-600">Tonton video ini untuk memahami Past Future Perfect Continuous Tense dengan lebih baik!</p>
+                        </div>
+                    </div>
+                    
+                    <div class="text-center">
+                        <a href="https://www.youtube.com/watch?v=EPxj5biKSdU" 
+                           target="_blank" 
+                           rel="noopener noreferrer"
+                           class="inline-flex items-center gap-2 md:gap-3 bg-red-600 hover:bg-red-700 text-white font-bold py-3 md:py-4 px-4 md:px-8 rounded-lg transition-colors shadow-lg hover:shadow-xl transform hover:scale-105">
+                            <div class="text-xl md:text-2xl">▶️</div>
+                            <div class="text-left">
+                                <div class="text-base md:text-lg">Tonton Video Pembelajaran</div>
+                                <div class="text-xs md:text-sm opacity-90">Past Future Perfect Continuous Tense - YouTube</div>
+                            </div>
+                        </a>
+                    </div>
+                    
+                    <div class="mt-3 md:mt-4 bg-white p-3 md:p-4 rounded-lg border border-red-200">
+                        <div class="flex items-center gap-2 mb-2">
+                            <span class="text-base md:text-lg">💡</span>
+                            <span class="font-semibold text-red-700 text-sm md:text-base">Tips Menonton:</span>
+                        </div>
+                        <ul class="text-xs md:text-sm text-gray-700 space-y-1">
+                            <li>• Klik tombol di atas untuk membuka video di YouTube</li>
+                            <li>• Perhatikan bagaimana Past Future Perfect Continuous Tense digunakan</li>
+                            <li>• Fokus pada pola would + have + been + V-ing dalam contoh kalimat</li>
+                            <li>• Catat kapan Past Future Perfect Continuous digunakan untuk aktivitas yang akan sudah berlangsung di masa lalu</li>
+                            <li>• Setelah menonton, lanjutkan ke aktivitas penemuan di bawah</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="grid md:grid-cols-2 gap-4 md:gap-8">
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold text-blue-600 mb-3 md:mb-4">Perhatikan Kalimat-kalimat Ini:</h3>
+                        <div class="space-y-3">
+                            <div class="bg-blue-50 p-3 md:p-4 rounded-lg border-l-4 border-blue-400">
+                                <p class="text-base md:text-lg">📚 <strong>I would have been studying</strong> English for 2 hours by 8 PM if I had time.</p>
+                                <p class="text-xs md:text-sm text-gray-600 mt-1">Saya akan sudah sedang belajar bahasa Inggris selama 2 jam sebelum jam 8 malam jika saya punya waktu.</p>
+                            </div>
+                            <div class="bg-green-50 p-3 md:p-4 rounded-lg border-l-4 border-green-400">
+                                <p class="text-base md:text-lg">🏃 <strong>She would have been running</strong> for 30 minutes when I called her.</p>
+                                <p class="text-xs md:text-sm text-gray-600 mt-1">Dia akan sudah sedang berlari selama 30 menit ketika saya meneleponnya.</p>
+                            </div>
+                            <div class="bg-purple-50 p-3 md:p-4 rounded-lg border-l-4 border-purple-400">
+                                <p class="text-base md:text-lg">💼 <strong>They would have been working</strong> on the project for 5 hours by midnight if it was urgent.</p>
+                                <p class="text-xs md:text-sm text-gray-600 mt-1">Mereka akan sudah sedang mengerjakan proyek selama 5 jam sebelum tengah malam jika itu mendesak.</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-lg md:text-xl font-semibold text-orange-600 mb-3 md:mb-4">Apa yang Kamu Perhatikan?</h3>
+                        <div class="bg-orange-50 p-4 md:p-6 rounded-lg">
+                            <div class="space-y-4">
+                                <div class="flex items-start gap-2 md:gap-3">
+                                    <span class="text-xl md:text-2xl">🤔</span>
+                                    <div>
+                                        <p class="font-medium text-sm md:text-base">Apa yang kamu perhatikan dari pola kalimat ini?</p>
+                                        <div class="mt-2 space-y-1">
+                                            <label class="flex items-center gap-2">
+                                                <input type="radio" name="timing" value="ongoing-past-future" class="text-blue-600">
+                                                <span class="text-sm md:text-base">Aktivitas yang akan sudah berlangsung di masa lalu</span>
+                                            </label>
+                                            <label class="flex items-center gap-2">
+                                                <input type="radio" name="timing" value="completed-now" class="text-blue-600">
+                                                <span class="text-sm md:text-base">Sudah selesai sekarang</span>
+                                            </label>
+                                            <label class="flex items-center gap-2">
+                                                <input type="radio" name="timing" value="future-action" class="text-blue-600">
+                                                <span class="text-sm md:text-base">Akan terjadi di masa depan</span>
+                                            </label>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <button onclick="checkDiscovery1()" class="mt-4 bg-orange-500 text-white px-4 md:px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors text-sm md:text-base">
+                                Periksa Jawaban
+                            </button>
+                            <div id="discovery1-result" class="mt-4 hidden"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button onclick="nextSection(2)" id="next-btn-1" class="mt-6 md:mt-8 bg-blue-600 text-white px-6 md:px-8 py-2 md:py-3 rounded-lg hover:bg-blue-700 transition-colors mx-auto block hidden text-sm md:text-base">
+                    Lanjut ke Penemuan Berikutnya →
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 2: Penemuan Pola -->
+        <section id="section-2" class="mb-8 md:mb-12 hidden">
+            <div class="bg-white rounded-xl shadow-lg p-4 md:p-8 card-hover">
+                <h2 class="text-xl md:text-3xl font-bold text-gray-800 mb-4 md:mb-6 text-center">
+                    🧩 Mari Temukan Polanya!
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold text-green-600 mb-4">Perhatikan Pola Kalimat:</h3>
+                        <div class="space-y-4">
+                            <div class="bg-gray-50 p-4 rounded-lg">
+                                <div class="grid grid-cols-3 gap-2 text-center font-medium mb-3">
+                                    <div class="bg-blue-100 p-2 rounded">Subjek</div>
+                                    <div class="bg-green-100 p-2 rounded">would + have + been + V-ing</div>
+                                    <div class="bg-purple-100 p-2 rounded">Keterangan</div>
+                                </div>
+                                <div class="space-y-2">
+                                    <div class="grid grid-cols-3 gap-2 text-center">
+                                        <div class="bg-blue-50 p-2 rounded">I</div>
+                                        <div class="bg-green-50 p-2 rounded">would have been studying</div>
+                                        <div class="bg-purple-50 p-2 rounded">for 2 hours by 8 PM if I had time</div>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 text-center">
+                                        <div class="bg-blue-50 p-2 rounded">She</div>
+                                        <div class="bg-green-50 p-2 rounded">would have been running</div>
+                                        <div class="bg-purple-50 p-2 rounded">for 30 minutes when I called her</div>
+                                    </div>
+                                    <div class="grid grid-cols-3 gap-2 text-center">
+                                        <div class="bg-blue-50 p-2 rounded">They</div>
+                                        <div class="bg-green-50 p-2 rounded">would have been working</div>
+                                        <div class="bg-purple-50 p-2 rounded">for 5 hours by midnight if it was urgent</div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold text-red-600 mb-4">Apa Pola yang Kamu Temukan?</h3>
+                        <div class="bg-red-50 p-6 rounded-lg">
+                            <p class="mb-4">Perhatikan pola kata kerja yang digunakan:</p>
+                            <div class="space-y-3">
+                                <div class="bg-white p-3 rounded border">
+                                    <p><strong>Semua Subjek:</strong> <span class="text-green-600">would + have + been + V-ing</span> (would have been studying, would have been running, would have been working)</p>
+                                </div>
+                                <div class="bg-white p-3 rounded border">
+                                    <p><strong>V-ing Examples:</strong> studying, running, working, playing, reading, writing</p>
+                                </div>
+                                <div class="bg-white p-3 rounded border">
+                                    <p><strong>Keterangan:</strong> for 2 hours by 8 PM if I had time, for 30 minutes when I called her, for 5 hours by midnight if it was urgent</p>
+                                </div>
+                            </div>
+                            
+                            <div class="mt-4">
+                                <p class="font-medium mb-2">Apa yang kamu simpulkan tentang pola ini?</p>
+                                <textarea id="pattern-conclusion" class="w-full p-3 border rounded-lg" rows="3" 
+                                         placeholder="Tuliskan kesimpulanmu tentang pola would + have + been + V-ing untuk Past Future Perfect Continuous Tense..."></textarea>
+                                <button onclick="checkPattern()" class="mt-3 bg-red-500 text-white px-6 py-2 rounded-lg hover:bg-red-600 transition-colors">
+                                    Periksa Kesimpulan
+                                </button>
+                                <div id="pattern-result" class="mt-3 hidden"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button onclick="nextSection(3)" id="next-btn-2" class="mt-8 bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors mx-auto block hidden">
+                    Lanjut ke Konstruksi Rumus →
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 3: Konstruksi Rumus -->
+        <section id="section-3" class="mb-12 hidden">
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 card-hover">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">
+                    🏗️ Mari Bangun Rumus Past Future Perfect Continuous Tense!
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold text-indigo-600 mb-4">Berdasarkan Temuanmu:</h3>
+                        <div class="space-y-4">
+                            <div class="bg-indigo-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">Kalimat Positif:</h4>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <span class="bg-blue-100 px-3 py-1 rounded">Subjek</span>
+                                        <span>+</span>
+                                        <span class="bg-green-100 px-3 py-1 rounded">would</span>
+                                        <span>+</span>
+                                        <span class="bg-yellow-100 px-3 py-1 rounded">have</span>
+                                        <span>+</span>
+                                        <span class="bg-orange-100 px-3 py-1 rounded">been</span>
+                                        <span>+</span>
+                                        <span class="bg-purple-100 px-3 py-1 rounded">V-ing</span>
+                                    </div>
+                                    <div class="text-sm text-gray-600">
+                                        <p>• Semua subjek + would + have + been + V-ing</p>
+                                        <p>• Contoh: I would have been studying, She would have been running, They would have been working</p>
+                                        <p>• V-ing: studying, running, working, playing, reading, writing</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-red-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">Kalimat Negatif:</h4>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <span class="bg-blue-100 px-3 py-1 rounded">Subjek</span>
+                                        <span>+</span>
+                                        <span class="bg-red-100 px-3 py-1 rounded">would not</span>
+                                        <span>+</span>
+                                        <span class="bg-yellow-100 px-3 py-1 rounded">have</span>
+                                        <span>+</span>
+                                        <span class="bg-orange-100 px-3 py-1 rounded">been</span>
+                                        <span>+</span>
+                                        <span class="bg-green-100 px-3 py-1 rounded">V-ing</span>
+                                    </div>
+                                    <div class="text-sm text-gray-600">
+                                        <p>• Semua subjek + would not + have + been + V-ing</p>
+                                        <p>• Contoh: I would not have been studying, She would not have been running</p>
+                                        <p>• Singkatan: wouldn't have been (would not have been)</p>
+                                    </div>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-yellow-50 p-4 rounded-lg">
+                                <h4 class="font-semibold mb-2">Kalimat Tanya:</h4>
+                                <div class="space-y-2">
+                                    <div class="flex items-center gap-2 flex-wrap">
+                                        <span class="bg-yellow-100 px-3 py-1 rounded">Would</span>
+                                        <span>+</span>
+                                        <span class="bg-blue-100 px-3 py-1 rounded">Subjek</span>
+                                        <span>+</span>
+                                        <span class="bg-orange-100 px-3 py-1 rounded">have</span>
+                                        <span>+</span>
+                                        <span class="bg-pink-100 px-3 py-1 rounded">been</span>
+                                        <span>+</span>
+                                        <span class="bg-green-100 px-3 py-1 rounded">V-ing</span>
+                                        <span>?</span>
+                                    </div>
+                                    <div class="text-sm text-gray-600">
+                                        <p>• Would + semua subjek + have + been + V-ing?</p>
+                                        <p>• Contoh: Would you have been studying? Would she have been running?</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold text-orange-600 mb-4">Latihan Konstruksi:</h3>
+                        <div class="bg-orange-50 p-6 rounded-lg">
+                            <p class="mb-4">Susun kalimat berikut sesuai rumus yang telah kita temukan:</p>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white p-4 rounded border">
+                                    <p class="font-medium mb-2">1. Positif: She / would / have / been / studying / English / for 2 hours by 8 PM if she had time</p>
+                                    <input type="text" id="construct1" class="w-full p-2 border rounded" 
+                                           placeholder="Susun menjadi kalimat Past Future Perfect Continuous Tense...">
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded border">
+                                    <p class="font-medium mb-2">2. Negatif: They / would not / have / been / working / on the project / for 5 hours if it was not urgent</p>
+                                    <input type="text" id="construct2" class="w-full p-2 border rounded" 
+                                           placeholder="Susun menjadi kalimat negatif...">
+                                </div>
+                                
+                                <div class="bg-white p-4 rounded border">
+                                    <p class="font-medium mb-2">3. Tanya: Would / you / have / been / reading / the book / for 1 hour by midnight if you were focused?</p>
+                                    <input type="text" id="construct3" class="w-full p-2 border rounded" 
+                                           placeholder="Susun menjadi kalimat tanya...">
+                                </div>
+                            </div>
+                            
+                            <button onclick="checkConstruction()" class="mt-4 bg-orange-500 text-white px-6 py-2 rounded-lg hover:bg-orange-600 transition-colors">
+                                Periksa Konstruksi
+                            </button>
+                            <div id="construction-result" class="mt-4 hidden"></div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button onclick="nextSection(4)" id="next-btn-3" class="mt-8 bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors mx-auto block hidden">
+                    Lanjut ke Latihan Mendalam →
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 4: Latihan Konstruktif -->
+        <section id="section-4" class="mb-12 hidden">
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 card-hover">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">
+                    💪 Latihan Konstruktif
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold text-teal-600 mb-4">Analisis Situasi:</h3>
+                        <div class="bg-teal-50 p-6 rounded-lg">
+                            <div class="mb-4">
+                                <h4 class="font-semibold mb-2">📖 Cerita: Rencana Sarah yang Tidak Terlaksana</h4>
+                                <p class="text-gray-700 leading-relaxed">
+                                    Sarah adalah seorang mahasiswa yang sering menyesali aktivitas yang tidak bisa dilakukan secara berkelanjutan. 
+                                    Dia berkata bahwa dia would have been studying bahasa Inggris selama 2 jam sebelum jam 8 malam jika dia punya waktu. 
+                                    Sarah juga mengatakan bahwa dia would have been practicing drama selama 3 jam sebelum sore jika ada kesempatan. 
+                                    Dia menyesal karena would have been working paruh waktu selama 4 jam di sore hari jika dia membutuhkan uang saku. 
+                                    Sarah juga berkata bahwa dia would have been attending kuliah secara konsisten selama bertahun-tahun jika dia fokus. 
+                                    Dia mengatakan would have been learning musik selama 1 jam sebelum malam hari jika dia punya waktu luang. 
+                                    Sarah menyesal would have been participating aktif dalam organisasi mahasiswa selama semester ini jika dia terpilih.
+                                </p>
+                            </div>
+                            
+                            <div class="space-y-3">
+                                <p class="font-medium">Berdasarkan cerita di atas, buatlah:</p>
+                                <div class="space-y-2">
+                                    <div>
+                                        <label class="block text-sm font-medium mb-1">3 kalimat positif:</label>
+                                        <textarea id="positive-sentences" class="w-full p-2 border rounded" rows="3" 
+                                                 placeholder="Contoh: Sarah would have been studying English for 2 hours by 8 PM if she had time."></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium mb-1">2 kalimat negatif:</label>
+                                        <textarea id="negative-sentences" class="w-full p-2 border rounded" rows="2" 
+                                                 placeholder="Contoh: Sarah would not have been working part-time for 4 hours if she didn't need extra money."></textarea>
+                                    </div>
+                                    <div>
+                                        <label class="block text-sm font-medium mb-1">2 kalimat tanya:</label>
+                                        <textarea id="question-sentences" class="w-full p-2 border rounded" rows="2" 
+                                                 placeholder="Contoh: Would Sarah have been living in the dorm for a year if her parents had allowed her?"></textarea>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold text-pink-600 mb-4">Identifikasi Kesalahan:</h3>
+                        <div class="bg-pink-50 p-6 rounded-lg">
+                            <p class="mb-4">Temukan dan perbaiki kesalahan dalam kalimat-kalimat berikut:</p>
+                            
+                            <div class="space-y-4">
+                                <div class="bg-white p-3 rounded border">
+                                    <p class="text-red-600 mb-2">❌ She would have been study English for 2 hours by 8 PM if she had time.</p>
+                                    <input type="text" id="error1" class="w-full p-2 border rounded" 
+                                           placeholder="Perbaikan:">
+                                </div>
+                                
+                                <div class="bg-white p-3 rounded border">
+                                    <p class="text-red-600 mb-2">❌ I would not have been work late for 4 hours by midnight if the project was not urgent.</p>
+                                    <input type="text" id="error2" class="w-full p-2 border rounded" 
+                                           placeholder="Perbaikan:">
+                                </div>
+                                
+                                <div class="bg-white p-3 rounded border">
+                                    <p class="text-red-600 mb-2">❌ Would you have been slept for 8 hours by midnight if you were tired?</p>
+                                    <input type="text" id="error3" class="w-full p-2 border rounded" 
+                                           placeholder="Perbaikan:">
+                                </div>
+                                
+                                <div class="bg-white p-3 rounded border">
+                                    <p class="text-red-600 mb-2">❌ They would have been lived in Jakarta for 5 years by 2020 if they had the chance.</p>
+                                    <input type="text" id="error4" class="w-full p-2 border rounded" 
+                                           placeholder="Perbaikan:">
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="mt-8 text-center">
+                    <button onclick="checkExercises()" class="bg-teal-500 text-white px-8 py-3 rounded-lg hover:bg-teal-600 transition-colors mr-4">
+                        Periksa Latihan
+                    </button>
+                    <div id="exercise-result" class="mt-4 hidden"></div>
+                </div>
+                
+                <button onclick="nextSection(5)" id="next-btn-4" class="mt-8 bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors mx-auto block hidden">
+                    Lanjut ke TOEFL Challenge →
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 5: TOEFL Challenge -->
+        <section id="section-5" class="mb-12 hidden">
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 card-hover">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">
+                    🎯 TOEFL Challenge - Level Internasional
+                </h2>
+                
+                <div class="bg-gradient-to-r from-red-500 to-orange-500 text-white p-4 rounded-lg mb-6">
+                    <div class="flex items-center gap-3">
+                        <div class="text-3xl">⚡</div>
+                        <div>
+                            <h3 class="font-bold text-lg">Tantangan TOEFL Structure & Written Expression</h3>
+                            <p class="text-sm opacity-90">Uji kemampuan Past Future Perfect Tense mu dengan soal-soal setara tes TOEFL internasional!</p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Timer -->
+                <div class="bg-gray-100 p-3 md:p-4 rounded-lg mb-4 md:mb-6 text-center">
+                    <div class="flex flex-col md:flex-row justify-center items-center gap-3 md:gap-4">
+                        <div class="text-xl md:text-2xl">⏱️</div>
+                        <div>
+                            <p class="font-semibold text-sm md:text-base">Waktu Tersisa:</p>
+                            <div id="timer" class="text-xl md:text-2xl font-bold text-red-600">15:00</div>
+                        </div>
+                        <button onclick="startToeflTest()" id="start-toefl-btn" class="bg-green-500 text-white px-4 md:px-6 py-2 rounded-lg hover:bg-green-600 transition-colors text-sm md:text-base">
+                            Mulai Tes
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TOEFL Questions -->
+                <div id="toefl-questions" class="hidden">
+                    <div class="space-y-6">
+                        <!-- Question 1 -->
+                        <div class="bg-blue-50 p-4 md:p-6 rounded-lg border-l-4 border-blue-400">
+                            <h4 class="font-bold mb-2 md:mb-3 text-sm md:text-base">Question 1 of 10</h4>
+                            <p class="mb-3 md:mb-4 text-sm md:text-base"><strong>Choose the correct answer to complete the sentence:</strong></p>
+                            <p class="text-base md:text-lg mb-3 md:mb-4">I _______ English for 2 hours by 8 PM if I had time yesterday.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q1" value="A" class="text-blue-600">
+                                    <span class="text-sm md:text-base">(A) would have been studying</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q1" value="B" class="text-blue-600">
+                                    <span class="text-sm md:text-base">(B) would have studied</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q1" value="C" class="text-blue-600">
+                                    <span class="text-sm md:text-base">(C) will have been studying</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q1" value="D" class="text-blue-600">
+                                    <span class="text-sm md:text-base">(D) would have been study</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 2 -->
+                        <div class="bg-green-50 p-6 rounded-lg border-l-4 border-green-400">
+                            <h4 class="font-bold mb-3">Question 2 of 10</h4>
+                            <p class="mb-4"><strong>Identify the error in the underlined parts:</strong></p>
+                            <p class="text-lg mb-4">She <u>(A) would</u> <u>(B) have been went</u> <u>(C) to the gym</u> <u>(D) for 1 hour by 9 PM if she had time</u>.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q2" value="A" class="text-blue-600">
+                                    <span>(A) would</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q2" value="B" class="text-blue-600">
+                                    <span>(B) have been went</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q2" value="C" class="text-blue-600">
+                                    <span>(C) to the gym</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q2" value="D" class="text-blue-600">
+                                    <span>(D) for 1 hour by 9 PM if she had time</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 3 -->
+                        <div class="bg-purple-50 p-6 rounded-lg border-l-4 border-purple-400">
+                            <h4 class="font-bold mb-3">Question 3 of 10</h4>
+                            <p class="mb-4"><strong>Choose the correct answer:</strong></p>
+                            <p class="text-lg mb-4">_______ you _______ on the task for 3 hours by midnight if you were focused?</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q3" value="A" class="text-blue-600">
+                                    <span>(A) Would / have been working</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q3" value="B" class="text-blue-600">
+                                    <span>(B) Would / have been work</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q3" value="C" class="text-blue-600">
+                                    <span>(C) Will / have been working</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q3" value="D" class="text-blue-600">
+                                    <span>(D) Would / been working</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 4 -->
+                        <div class="bg-yellow-50 p-6 rounded-lg border-l-4 border-yellow-400">
+                            <h4 class="font-bold mb-3">Question 4 of 10</h4>
+                            <p class="mb-4"><strong>Complete the sentence with the correct form:</strong></p>
+                            <p class="text-lg mb-4">They _______ on the project for 5 hours by Friday if it was urgent.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q4" value="A" class="text-blue-600">
+                                    <span>(A) would have been working</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q4" value="B" class="text-blue-600">
+                                    <span>(B) would have been work</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q4" value="C" class="text-blue-600">
+                                    <span>(C) will have been working</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q4" value="D" class="text-blue-600">
+                                    <span>(D) would been working</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 5 -->
+                        <div class="bg-red-50 p-6 rounded-lg border-l-4 border-red-400">
+                            <h4 class="font-bold mb-3">Question 5 of 10</h4>
+                            <p class="mb-4"><strong>Find the error:</strong></p>
+                            <p class="text-lg mb-4">By the time you arrived, I <u>(A) would</u> <u>(B) have been ate</u> <u>(C) dinner</u> <u>(D) for 30 minutes if I was hungry</u>.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q5" value="A" class="text-blue-600">
+                                    <span>(A) would</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q5" value="B" class="text-blue-600">
+                                    <span>(B) have been ate</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q5" value="C" class="text-blue-600">
+                                    <span>(C) dinner</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q5" value="D" class="text-blue-600">
+                                    <span>(D) for 30 minutes if I was hungry</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 6 -->
+                        <div class="bg-indigo-50 p-6 rounded-lg border-l-4 border-indigo-400">
+                            <h4 class="font-bold mb-3">Question 6 of 10</h4>
+                            <p class="mb-4"><strong>Choose the best completion:</strong></p>
+                            <p class="text-lg mb-4">We _______ on our homework for 2 hours by 9 PM if we had started earlier.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q6" value="A" class="text-blue-600">
+                                    <span>(A) would have been working</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q6" value="B" class="text-blue-600">
+                                    <span>(B) would have been work</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q6" value="C" class="text-blue-600">
+                                    <span>(C) will have been working</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q6" value="D" class="text-blue-600">
+                                    <span>(D) would been working</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 7 -->
+                        <div class="bg-teal-50 p-6 rounded-lg border-l-4 border-teal-400">
+                            <h4 class="font-bold mb-3">Question 7 of 10</h4>
+                            <p class="mb-4"><strong>Identify the incorrect part:</strong></p>
+                            <p class="text-lg mb-4">If I had money, I <u>(A) would</u> <u>(B) have been buying</u> <u>(C) a new car</u> <u>(D) for 2 hours by now</u>.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q7" value="A" class="text-blue-600">
+                                    <span>(A) would</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q7" value="B" class="text-blue-600">
+                                    <span>(B) have been buying</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q7" value="C" class="text-blue-600">
+                                    <span>(C) a new car</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q7" value="D" class="text-blue-600">
+                                    <span>(D) for 2 hours by now</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 8 -->
+                        <div class="bg-pink-50 p-6 rounded-lg border-l-4 border-pink-400">
+                            <h4 class="font-bold mb-3">Question 8 of 10</h4>
+                            <p class="mb-4"><strong>Complete the sentence:</strong></p>
+                            <p class="text-lg mb-4">She _______ in the meeting for 1 hour by 3 PM if she was not busy.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q8" value="A" class="text-blue-600">
+                                    <span>(A) would have been participating</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q8" value="B" class="text-blue-600">
+                                    <span>(B) would have been participate</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q8" value="C" class="text-blue-600">
+                                    <span>(C) will have been participating</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q8" value="D" class="text-blue-600">
+                                    <span>(D) would been participating</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 9 -->
+                        <div class="bg-orange-50 p-6 rounded-lg border-l-4 border-orange-400">
+                            <h4 class="font-bold mb-3">Question 9 of 10</h4>
+                            <p class="mb-4"><strong>Find the grammatical error:</strong></p>
+                            <p class="text-lg mb-4">My father <u>(A) would</u> <u>(B) have been read</u> <u>(C) the newspaper</u> <u>(D) for 30 minutes by morning if he had time</u>.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q9" value="A" class="text-blue-600">
+                                    <span>(A) would</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q9" value="B" class="text-blue-600">
+                                    <span>(B) have been read</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q9" value="C" class="text-blue-600">
+                                    <span>(C) the newspaper</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q9" value="D" class="text-blue-600">
+                                    <span>(D) for 30 minutes by morning if he had time</span>
+                                </label>
+                            </div>
+                        </div>
+
+                        <!-- Question 10 -->
+                        <div class="bg-gray-50 p-6 rounded-lg border-l-4 border-gray-400">
+                            <h4 class="font-bold mb-3">Question 10 of 10</h4>
+                            <p class="mb-4"><strong>Choose the correct completion:</strong></p>
+                            <p class="text-lg mb-4">If the weather was nice, we _______ our picnic for 3 hours by sunset.</p>
+                            <div class="space-y-2">
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q10" value="A" class="text-blue-600">
+                                    <span>(A) would have been enjoying</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q10" value="B" class="text-blue-600">
+                                    <span>(B) would have been enjoy</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q10" value="C" class="text-blue-600">
+                                    <span>(C) will have been enjoying</span>
+                                </label>
+                                <label class="flex items-center gap-2">
+                                    <input type="radio" name="q10" value="D" class="text-blue-600">
+                                    <span>(D) would been enjoying</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="mt-6 md:mt-8 text-center">
+                        <button onclick="submitToeflTest()" id="submit-toefl-btn" class="bg-red-500 text-white px-6 md:px-8 py-2 md:py-3 rounded-lg hover:bg-red-600 transition-colors text-base md:text-lg font-semibold">
+                            Submit TOEFL Test
+                        </button>
+                    </div>
+                </div>
+
+                <!-- TOEFL Results -->
+                <div id="toefl-results" class="hidden mt-8">
+                    <div class="bg-gradient-to-r from-green-500 to-blue-500 text-white p-6 rounded-lg text-center">
+                        <h3 class="text-2xl font-bold mb-4">🎯 TOEFL Test Results</h3>
+                        <div id="toefl-score" class="text-4xl font-bold mb-2">0/10</div>
+                        <div id="toefl-percentage" class="text-xl mb-4">0%</div>
+                        <div id="toefl-level" class="text-lg font-semibold mb-4"></div>
+                        <div id="toefl-feedback" class="text-sm opacity-90"></div>
+                    </div>
+                    
+                    <div id="detailed-answers" class="mt-6 space-y-4"></div>
+                </div>
+                
+                <button onclick="nextSection(6)" id="next-btn-5" class="mt-8 bg-blue-600 text-white px-8 py-3 rounded-lg hover:bg-blue-700 transition-colors mx-auto block hidden">
+                    Lihat Kesimpulan →
+                </button>
+            </div>
+        </section>
+
+        <!-- Section 6: Kesimpulan -->
+        <section id="section-6" class="mb-12 hidden">
+            <div class="bg-white rounded-xl shadow-lg p-6 md:p-8 card-hover">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-6 text-center">
+                    🎯 Kesimpulan Pembelajaran
+                </h2>
+                
+                <div class="grid md:grid-cols-2 gap-8">
+                    <div>
+                        <h3 class="text-xl font-semibold text-green-600 mb-4">Apa yang Telah Kita Pelajari:</h3>
+                        <div class="space-y-4">
+                            <div class="bg-green-50 p-4 rounded-lg border-l-4 border-green-400">
+                                <h4 class="font-semibold mb-2">🎯 Fungsi Past Future Perfect Continuous Tense:</h4>
+                                <ul class="space-y-1 text-sm">
+                                    <li>• Menyatakan aktivitas yang akan sudah berlangsung secara berkelanjutan di masa lalu</li>
+                                    <li>• Menunjukkan situasi hipotesis yang akan sudah berlangsung dengan durasi di masa lalu</li>
+                                    <li>• Mengungkapkan aktivitas berkelanjutan yang akan sudah berlangsung jika kondisi tertentu terpenuhi</li>
+                                </ul>
+                            </div>
+                            
+                            <div class="bg-blue-50 p-4 rounded-lg border-l-4 border-blue-400">
+                                <h4 class="font-semibold mb-2">📝 Rumus yang Kita Temukan:</h4>
+                                <div class="text-sm space-y-1">
+                                    <p><strong>Positif:</strong> S + would + have + been + V-ing + O/C</p>
+                                    <p><strong>Negatif:</strong> S + would not + have + been + V-ing + O/C</p>
+                                    <p><strong>Tanya:</strong> Would + S + have + been + V-ing + O/C?</p>
+                                </div>
+                            </div>
+                            
+                            <div class="bg-purple-50 p-4 rounded-lg border-l-4 border-purple-400">
+                                <h4 class="font-semibold mb-2">⚡ Aturan Penting:</h4>
+                                <ul class="space-y-1 text-sm">
+                                    <li>• Semua subjek + would + have + been + V-ing (tidak ada perbedaan)</li>
+                                    <li>• V-ing examples: studying, running, working, playing, reading, writing</li>
+                                    <li>• Sering digunakan dengan for 2 hours by 8 PM if I had time, for 30 minutes when I called her, for 5 hours by midnight if it was urgent</li>
+                                    <li>• Singkatan: wouldn't have been = would not have been</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div>
+                        <h3 class="text-xl font-semibold text-orange-600 mb-4">Refleksi Pembelajaran:</h3>
+                        <div class="bg-orange-50 p-6 rounded-lg">
+                            <div class="space-y-4">
+                                <div>
+                                    <p class="font-medium mb-2">Bagaimana perasaanmu setelah belajar?</p>
+                                    <div class="flex gap-2 flex-wrap">
+                                        <button onclick="selectFeeling('excited')" class="feeling-btn bg-yellow-200 px-3 py-1 rounded-full text-sm hover:bg-yellow-300 transition-colors">
+                                            😄 Senang
+                                        </button>
+                                        <button onclick="selectFeeling('confident')" class="feeling-btn bg-green-200 px-3 py-1 rounded-full text-sm hover:bg-green-300 transition-colors">
+                                            💪 Percaya Diri
+                                        </button>
+                                        <button onclick="selectFeeling('confused')" class="feeling-btn bg-red-200 px-3 py-1 rounded-full text-sm hover:bg-red-300 transition-colors">
+                                            🤔 Masih Bingung
+                                        </button>
+                                        <button onclick="selectFeeling('motivated')" class="feeling-btn bg-blue-200 px-3 py-1 rounded-full text-sm hover:bg-blue-300 transition-colors">
+                                            🚀 Termotivasi
+                                        </button>
+                                    </div>
+                                </div>
+                                
+                                <div>
+                                    <p class="font-medium mb-2">Apa yang paling berkesan dari pembelajaran ini?</p>
+                                    <textarea id="reflection" class="w-full p-3 border rounded-lg" rows="3" 
+                                             placeholder="Tuliskan refleksimu..."></textarea>
+                                </div>
+                                
+                                <div>
+                                    <p class="font-medium mb-2">Bagian mana yang masih perlu diperdalam?</p>
+                                    <div class="space-y-2">
+                                        <label class="flex items-center gap-2">
+                                            <input type="checkbox" class="text-blue-600">
+                                            <span class="text-sm">Penggunaan would + have + V3 untuk semua subjek</span>
+                                        </label>
+                                        <label class="flex items-center gap-2">
+                                            <input type="checkbox" class="text-blue-600">
+                                            <span class="text-sm">Bentuk kata kerja V3 (studied, finished, completed)</span>
+                                        </label>
+                                        <label class="flex items-center gap-2">
+                                            <input type="checkbox" class="text-blue-600">
+                                            <span class="text-sm">Pembentukan kalimat negatif (would not + have + V3)</span>
+                                        </label>
+                                        <label class="flex items-center gap-2">
+                                            <input type="checkbox" class="text-blue-600">
+                                            <span class="text-sm">Pembentukan kalimat tanya (Would + S + have + V3)</span>
+                                        </label>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="mt-6 bg-gradient-to-r from-blue-500 to-purple-600 text-white p-6 rounded-lg text-center">
+                            <h4 class="text-xl font-bold mb-2">🎉 Selamat!</h4>
+                            <p class="mb-4">Kamu telah berhasil membangun pemahaman tentang Past Future Perfect Tense melalui penemuan terbimbing!</p>
+                            <div class="flex justify-center gap-4">
+                                <button onclick="restartLearning()" class="bg-white text-blue-600 px-4 py-2 rounded-lg hover:bg-gray-100 transition-colors">
+                                    🔄 Ulangi Pembelajaran
+                                </button>
+                                <button onclick="downloadSummary()" class="bg-yellow-500 text-white px-4 py-2 rounded-lg hover:bg-yellow-600 transition-colors">
+                                    📄 Unduh Ringkasan
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white py-4 md:py-6 mt-8 md:mt-12">
+        <div class="max-w-6xl mx-auto px-4 text-center">
+            <p class="text-base md:text-lg font-medium">2025 Mathnology</p>
+        </div>
+    </footer>
+
+    <script>
+        let currentSection = 1;
+        let progress = 0;
+        let selectedFeeling = '';
+
+        function updateProgress(newProgress) {
+            progress = newProgress;
+            document.getElementById('progress-bar').style.width = progress + '%';
+            document.getElementById('progress-text').textContent = progress + '%';
+        }
+
+        function updateTimeline(activeSection) {
+            // Reset all timeline items
+            for (let i = 1; i <= 6; i++) {
+                const timelineItem = document.getElementById(`timeline-${i}`);
+                const circle = timelineItem.querySelector('.w-12');
+                const title = timelineItem.querySelector('h4');
+                const description = timelineItem.querySelector('p');
+                
+                if (i < activeSection) {
+                    // Completed sections
+                    timelineItem.classList.remove('opacity-60');
+                    timelineItem.classList.add('border-green-200');
+                    timelineItem.classList.remove('border-gray-200', 'border-blue-200');
+                    circle.classList.remove('bg-gray-400', 'bg-blue-500');
+                    circle.classList.add('bg-green-500');
+                    title.classList.remove('text-gray-500', 'text-blue-700');
+                    title.classList.add('text-green-700');
+                    description.classList.remove('text-gray-500', 'text-gray-600');
+                    description.classList.add('text-gray-600');
+                } else if (i === activeSection) {
+                    // Current section
+                    timelineItem.classList.remove('opacity-60');
+                    timelineItem.classList.add('border-blue-200');
+                    timelineItem.classList.remove('border-gray-200', 'border-green-200');
+                    circle.classList.remove('bg-gray-400', 'bg-green-500');
+                    circle.classList.add('bg-blue-500');
+                    title.classList.remove('text-gray-500', 'text-green-700');
+                    title.classList.add('text-blue-700');
+                    description.classList.remove('text-gray-500');
+                    description.classList.add('text-gray-600');
+                } else {
+                    // Future sections
+                    timelineItem.classList.add('opacity-60');
+                    timelineItem.classList.add('border-gray-200');
+                    timelineItem.classList.remove('border-blue-200', 'border-green-200');
+                    circle.classList.remove('bg-blue-500', 'bg-green-500');
+                    circle.classList.add('bg-gray-400');
+                    title.classList.remove('text-blue-700', 'text-green-700');
+                    title.classList.add('text-gray-500');
+                    description.classList.remove('text-gray-600');
+                    description.classList.add('text-gray-500');
+                }
+            }
+        }
+
+        function nextSection(sectionNumber) {
+            // Hide current section
+            document.getElementById(`section-${currentSection}`).classList.add('hidden');
+            
+            // Show next section
+            document.getElementById(`section-${sectionNumber}`).classList.remove('hidden');
+            document.getElementById(`section-${sectionNumber}`).classList.add('fade-in');
+            
+            currentSection = sectionNumber;
+            updateProgress(Math.round((sectionNumber / 6) * 100));
+            updateTimeline(sectionNumber);
+            
+            // Scroll to top of new section
+            document.getElementById(`section-${sectionNumber}`).scrollIntoView({ behavior: 'smooth' });
+        }
+
+        function checkDiscovery1() {
+            const selected = document.querySelector('input[name="timing"]:checked');
+            const resultDiv = document.getElementById('discovery1-result');
+            
+            if (!selected) {
+                resultDiv.innerHTML = '<div class="bg-yellow-100 border border-yellow-400 text-yellow-700 px-4 py-3 rounded">Pilih salah satu jawaban terlebih dahulu!</div>';
+                resultDiv.classList.remove('hidden');
+                return;
+            }
+            
+            if (selected.value === 'ongoing-past-future') {
+                resultDiv.innerHTML = `
+                    <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded">
+                        <p class="font-bold">🎉 Benar!</p>
+                        <p>Kalimat-kalimat tersebut menyatakan aktivitas yang akan sudah berlangsung secara berkelanjutan di masa lalu. Ini adalah ciri khas Past Future Perfect Continuous Tense!</p>
+                    </div>
+                `;
+                document.getElementById('next-btn-1').classList.remove('hidden');
+                document.getElementById('next-btn-1').classList.add('bounce');
+            } else {
+                resultDiv.innerHTML = `
+                    <div class="bg-red-100 border border-red-400 text-red-700 px-4 py-3 rounded">
+                        <p class="font-bold">🤔 Coba lagi!</p>
+                        <p>Perhatikan kata-kata seperti "would have been studying", "would have been running", "would have been working" dan keterangan "for 2 hours by 8 PM if I had time", "for 30 minutes when I called her", "for 5 hours by midnight if it was urgent". Ini menunjukkan aktivitas yang akan sudah berlangsung secara berkelanjutan di masa lalu.</p>
+                    </div>
+                `;
+            }
+            
+            resultDiv.classList.remove('hidden');
+        }
+
+        function checkPattern() {
+            const conclusion = document.getElementById('pattern-conclusion').value.toLowerCase();
+            const resultDiv = document.getElementById('pattern-result');
+            
+            if (conclusion.length < 10) {
+                resultDiv.innerHTML = '<div class="bg-yellow-100 border border-yellow-400 text-yellow-700 px-4 py-3 rounded">Tuliskan kesimpulanmu lebih detail!</div>';
+                resultDiv.classList.remove('hidden');
+                return;
+            }
+            
+            if (conclusion.includes('would') || conclusion.includes('have') || conclusion.includes('been') || conclusion.includes('v-ing') || conclusion.includes('berlangsung') || conclusion.includes('continuous') || conclusion.includes('masa lalu') || conclusion.includes('kondisi') || conclusion.includes('hipotesis') || conclusion.includes('past') || conclusion.includes('future') || conclusion.includes('perfect') || conclusion.includes('durasi')) {
+                resultDiv.innerHTML = `
+                    <div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded">
+                        <p class="font-bold">🎯 Kesimpulan yang bagus!</p>
+                        <p>Ya benar! Past Future Perfect Continuous Tense menggunakan would + have + been + V-ing untuk semua subjek. Digunakan untuk menyatakan aktivitas yang akan sudah berlangsung secara berkelanjutan di masa lalu.</p>
+                    </div>
+                `;
+                document.getElementById('next-btn-2').classList.remove('hidden');
+                document.getElementById('next-btn-2').classList.add('bounce');
+            } else {
+                resultDiv.innerHTML = `
+                    <div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded">
+                        <p class="font-bold">💡 Hampir benar!</p>
+                        <p>Coba perhatikan lagi pola would + have + been + V-ing untuk semua subjek. Past Future Perfect Continuous menunjukkan aktivitas yang akan sudah berlangsung secara berkelanjutan di masa lalu.</p>
+                    </div>
+                `;
+            }
+            
+            resultDiv.classList.remove('hidden');
+        }
+
+        function checkConstruction() {
+            const answers = {
+                construct1: "she would have been studying english for 2 hours by 8 pm if she had time",
+                construct2: "they would not have been working on the project for 5 hours if it was not urgent",
+                construct3: "would you have been reading the book for 1 hour by midnight if you were focused"
+            };
+            
+            let correct = 0;
+            let total = 3;
+            let feedback = '<div class="space-y-2">';
+            
+            for (let i = 1; i <= 3; i++) {
+                const userAnswer = document.getElementById(`construct${i}`).value.toLowerCase().trim();
+                const correctAnswer = answers[`construct${i}`];
+                
+                if (userAnswer.replace(/[.,!?]/g, '') === correctAnswer.replace(/[.,!?]/g, '')) {
+                    feedback += `<div class="bg-green-100 border border-green-400 text-green-700 px-3 py-2 rounded">
+                        ✅ Soal ${i}: Benar!
+                    </div>`;
+                    correct++;
+                } else {
+                    feedback += `<div class="bg-red-100 border border-red-400 text-red-700 px-3 py-2 rounded">
+                        ❌ Soal ${i}: ${correctAnswer.charAt(0).toUpperCase() + correctAnswer.slice(1)}.
+                    </div>`;
+                }
+            }
+            
+            feedback += '</div>';
+            
+            if (correct === total) {
+                feedback += '<div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mt-4"><p class="font-bold">🎉 Sempurna! Kamu sudah memahami konstruksi Past Future Perfect Continuous Tense!</p></div>';
+                document.getElementById('next-btn-3').classList.remove('hidden');
+                document.getElementById('next-btn-3').classList.add('bounce');
+            } else {
+                feedback += '<div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded mt-4"><p class="font-bold">💪 Terus berlatih! Perhatikan rumus would + have + been + V-ing yang telah kita temukan.</p></div>';
+            }
+            
+            document.getElementById('construction-result').innerHTML = feedback;
+            document.getElementById('construction-result').classList.remove('hidden');
+        }
+
+        function checkExercises() {
+            const errorCorrections = {
+                error1: "she would have been studying english for 2 hours by 8 pm if she had time",
+                error2: "i would not have been working late for 4 hours by midnight if the project was not urgent",
+                error3: "would you have been sleeping for 8 hours by midnight if you were tired",
+                error4: "they would have been living in jakarta for 5 years by 2020 if they had the chance"
+            };
+            
+            let correct = 0;
+            let total = 4;
+            let feedback = '<div class="space-y-2">';
+            
+            for (let i = 1; i <= 4; i++) {
+                const userAnswer = document.getElementById(`error${i}`).value.toLowerCase().trim();
+                const correctAnswer = errorCorrections[`error${i}`];
+                
+                if (userAnswer.replace(/[.,!?]/g, '') === correctAnswer.replace(/[.,!?]/g, '')) {
+                    feedback += `<div class="bg-green-100 border border-green-400 text-green-700 px-3 py-2 rounded">
+                        ✅ Koreksi ${i}: Benar!
+                    </div>`;
+                    correct++;
+                } else {
+                    feedback += `<div class="bg-red-100 border border-red-400 text-red-700 px-3 py-2 rounded">
+                        ❌ Koreksi ${i}: ${correctAnswer.charAt(0).toUpperCase() + correctAnswer.slice(1)}.
+                    </div>`;
+                }
+            }
+            
+            feedback += '</div>';
+            
+            // Check creative sentences
+            const positiveSentences = document.getElementById('positive-sentences').value.trim();
+            const negativeSentences = document.getElementById('negative-sentences').value.trim();
+            const questionSentences = document.getElementById('question-sentences').value.trim();
+            
+            if (positiveSentences && negativeSentences && questionSentences) {
+                feedback += '<div class="bg-blue-100 border border-blue-400 text-blue-700 px-4 py-3 rounded mt-4"><p class="font-bold">👏 Bagus! Kamu sudah membuat kalimat-kalimat kreatif berdasarkan cerita Sarah!</p></div>';
+            }
+            
+            if (correct >= 3) {
+                feedback += '<div class="bg-green-100 border border-green-400 text-green-700 px-4 py-3 rounded mt-4"><p class="font-bold">🎯 Excellent! Kamu sudah menguasai Past Future Perfect Continuous Tense!</p></div>';
+                document.getElementById('next-btn-4').classList.remove('hidden');
+                document.getElementById('next-btn-4').classList.add('bounce');
+            } else {
+                feedback += '<div class="bg-yellow-100 border border-yellow-400 text-yellow-700 px-4 py-3 rounded mt-4"><p class="font-bold">💪 Terus berlatih! Ingat aturan would + have + been + V-ing untuk semua subjek, would not + have + been + V-ing untuk negatif.</p></div>';
+            }
+            
+            document.getElementById('exercise-result').innerHTML = feedback;
+            document.getElementById('exercise-result').classList.remove('hidden');
+        }
+
+        function selectFeeling(feeling) {
+            selectedFeeling = feeling;
+            
+            // Remove active class from all buttons
+            document.querySelectorAll('.feeling-btn').forEach(btn => {
+                btn.classList.remove('ring-2', 'ring-blue-400');
+            });
+            
+            // Add active class to selected button
+            event.target.classList.add('ring-2', 'ring-blue-400');
+        }
+
+        function restartLearning() {
+            currentSection = 1;
+            updateProgress(0);
+            
+            // Hide all sections except first
+            for (let i = 2; i <= 6; i++) {
+                document.getElementById(`section-${i}`).classList.add('hidden');
+            }
+            
+            // Show first section
+            document.getElementById('section-1').classList.remove('hidden');
+            
+            // Reset all inputs
+            document.querySelectorAll('input, textarea').forEach(input => {
+                if (input.type === 'radio' || input.type === 'checkbox') {
+                    input.checked = false;
+                } else {
+                    input.value = '';
+                }
+            });
+            
+            // Hide all result divs and next buttons
+            document.querySelectorAll('[id$="-result"]').forEach(div => {
+                div.classList.add('hidden');
+            });
+            
+            document.querySelectorAll('[id^="next-btn-"]').forEach(btn => {
+                btn.classList.add('hidden');
+            });
+            
+            // Reset TOEFL test
+            document.getElementById('start-toefl-btn').style.display = 'inline-block';
+            document.getElementById('toefl-questions').classList.add('hidden');
+            document.getElementById('toefl-results').classList.add('hidden');
+            timeLeft = 900;
+            document.getElementById('timer').textContent = '15:00';
+            clearInterval(toeflTimer);
+            
+            // Scroll to top
+            window.scrollTo({ top: 0, behavior: 'smooth' });
+            updateTimeline(1);
+        }
+
+        function downloadSummary() {
+            const summaryContent = `
+PAST FUTURE PERFECT CONTINUOUS TENSE - RINGKASAN PEMBELAJARAN
+
+🎯 FUNGSI:
+• Menyatakan aktivitas yang akan sudah berlangsung secara berkelanjutan di masa lalu
+• Menunjukkan situasi hipotesis yang akan sudah berlangsung dengan durasi di masa lalu
+• Mengungkapkan aktivitas berkelanjutan yang akan sudah berlangsung jika kondisi tertentu terpenuhi
+
+📝 RUMUS:
+• Positif: S + would + have + been + V-ing + O/C
+• Negatif: S + would not + have + been + V-ing + O/C  
+• Tanya: Would + S + have + been + V-ing + O/C?
+
+⚡ ATURAN PENTING:
+• Semua subjek + would + have + been + V-ing (tidak ada perbedaan)
+• V-ing examples: studying, running, working, playing, reading, writing
+• Sering digunakan dengan for 2 hours by 8 PM if I had time, for 30 minutes when I called her, for 5 hours by midnight if it was urgent
+• Singkatan: wouldn't have been = would not have been
+
+📚 CONTOH:
+• Positif: I would have been studying English for 2 hours by 8 PM if I had time.
+• Negatif: I would not have been studying English for 2 hours by 8 PM if I had time.
+• Tanya: Would I have been studying English for 2 hours by 8 PM if I had time?
+
+---
+2025 Mathnology - Pembelajaran Interaktif
+            `;
+            
+            const blob = new Blob([summaryContent], { type: 'text/plain' });
+            const url = window.URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = 'Past_Future_Perfect_Tense_Summary.txt';
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            window.URL.revokeObjectURL(url);
+        }
+
+        let toeflTimer;
+        let timeLeft = 900; // 15 minutes in seconds
+
+        function startToeflTest() {
+            document.getElementById('start-toefl-btn').style.display = 'none';
+            document.getElementById('toefl-questions').classList.remove('hidden');
+            
+            // Start timer
+            toeflTimer = setInterval(function() {
+                timeLeft--;
+                const minutes = Math.floor(timeLeft / 60);
+                const seconds = timeLeft % 60;
+                document.getElementById('timer').textContent = 
+                    `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+                
+                if (timeLeft <= 0) {
+                    clearInterval(toeflTimer);
+                    submitToeflTest();
+                }
+            }, 1000);
+        }
+
+        function submitToeflTest() {
+            clearInterval(toeflTimer);
+            
+            const answers = {
+                q1: 'A', // would have been studying
+                q2: 'B', // have been went -> have been going
+                q3: 'A', // Would / have been working
+                q4: 'A', // would have been working
+                q5: 'B', // have been ate -> have been eating
+                q6: 'A', // would have been working
+                q7: 'B', // have been buying (doesn't make sense for buying a car continuously)
+                q8: 'A', // would have been participating
+                q9: 'B', // have been read -> have been reading
+                q10: 'A' // would have been enjoying
+            };
+
+            let score = 0;
+            let detailedFeedback = '';
+            
+            for (let i = 1; i <= 10; i++) {
+                const userAnswer = document.querySelector(`input[name="q${i}"]:checked`);
+                const isCorrect = userAnswer && userAnswer.value === answers[`q${i}`];
+                
+                if (isCorrect) score++;
+                
+                const questionColors = ['blue', 'green', 'purple', 'yellow', 'red', 'indigo', 'teal', 'pink', 'orange', 'gray'];
+                const color = questionColors[i-1];
+                
+                detailedFeedback += `
+                    <div class="bg-${color}-50 p-4 rounded-lg border-l-4 border-${color}-400">
+                        <div class="flex justify-between items-center">
+                            <h5 class="font-semibold">Question ${i}</h5>
+                            <span class="${isCorrect ? 'text-green-600' : 'text-red-600'} font-bold">
+                                ${isCorrect ? '✅ Correct' : '❌ Incorrect'}
+                            </span>
+                        </div>
+                        <p class="text-sm mt-2">
+                            <strong>Your answer:</strong> ${userAnswer ? userAnswer.value : 'No answer'}<br>
+                            <strong>Correct answer:</strong> ${answers[`q${i}`]}
+                        </p>
+                    </div>
+                `;
+            }
+
+            const percentage = Math.round((score / 10) * 100);
+            let level = '';
+            let feedback = '';
+
+            if (percentage >= 90) {
+                level = 'TOEFL Level: Advanced (550-600+)';
+                feedback = 'Outstanding! You have excellent command of Past Future Perfect Continuous Tense at TOEFL level.';
+            } else if (percentage >= 80) {
+                level = 'TOEFL Level: Upper-Intermediate (500-550)';
+                feedback = 'Great job! You show strong understanding with minor areas for improvement.';
+            } else if (percentage >= 70) {
+                level = 'TOEFL Level: Intermediate (450-500)';
+                feedback = 'Good work! Continue practicing to reach advanced level.';
+            } else if (percentage >= 60) {
+                level = 'TOEFL Level: Lower-Intermediate (400-450)';
+                feedback = 'Fair performance. Focus on would + have + been + V-ing structure and continuous contexts.';
+            } else {
+                level = 'TOEFL Level: Beginner (Below 400)';
+                feedback = 'Keep studying! Review the basic rules and practice more.';
+            }
+
+            document.getElementById('toefl-score').textContent = `${score}/10`;
+            document.getElementById('toefl-percentage').textContent = `${percentage}%`;
+            document.getElementById('toefl-level').textContent = level;
+            document.getElementById('toefl-feedback').textContent = feedback;
+            document.getElementById('detailed-answers').innerHTML = detailedFeedback;
+            
+            document.getElementById('toefl-questions').classList.add('hidden');
+            document.getElementById('toefl-results').classList.remove('hidden');
+            
+            document.getElementById('next-btn-5').classList.remove('hidden');
+            document.getElementById('next-btn-5').classList.add('bounce');
+        }
+
+        // Initialize progress
+        updateProgress(0);
+        updateTimeline(1);
+    </script>
+<script>(function(){function c(){var b=a.contentDocument||a.contentWindow.document;if(b){var d=b.createElement('script');d.innerHTML="window.__CF$cv$params={r:'96bdf51523c7fe0f',t:'MTc1NDY0NTAzMS4wMDAwMDA='};var a=document.createElement('script');a.nonce='';a.src='/cdn-cgi/challenge-platform/scripts/jsd/main.js';document.getElementsByTagName('head')[0].appendChild(a);";b.getElementsByTagName('head')[0].appendChild(d)}}if(document.body){var a=document.createElement('iframe');a.height=1;a.width=1;a.style.position='absolute';a.style.top=0;a.style.left=0;a.style.border='none';a.style.visibility='hidden';document.body.appendChild(a);if('loading'!==document.readyState)c();else if(window.addEventListener)document.addEventListener('DOMContentLoaded',c);else{var e=document.onreadystatechange||function(){};document.onreadystatechange=function(b){e(b);'loading'!==document.readyState&&(document.onreadystatechange=e,c())}}}})();</script></body>
+</html>
